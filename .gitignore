@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+ENV/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local outputs
+*.log
+
+# Optional third-party checkouts (see external/README.md)
+external/AngelinaReader/
+external/DSBI/
+external/DotNeuralNet/
